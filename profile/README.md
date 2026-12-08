@@ -17,4 +17,4 @@
 - **Packages:** [`@givelotus/compiler`](https://www.npmjs.com/package/@givelotus/compiler) on npm
 - **Repositories:** [`givelotus/lotus`](https://github.com/givelotus/lotus) (monorepo) · [`givelotus/lotusd`](https://github.com/givelotus/lotusd) (full node) · [`givelotus/rapture`](https://github.com/givelotus/rapture) · [`givelotus/lotus-vase`](https://github.com/givelotus/lotus-vase)
 - **AI / LLM Reference:** [lotus.net/llms.txt](https://lotus.net/llms.txt)
-- **Community:** [Discord](https://discord.gg/lotusia) · [Telegram](https://t.me/TheLotusNetwork) · [Reddit](https://www.reddit.com/r/lotusproject/)
+- **Community:** [X (@givelotus)](https://x.com/givelotus) · [Discord](https://discord.gg/lotusia) · [Telegram](https://t.me/TheLotusNetwork) · [Reddit](https://www.reddit.com/r/lotusproject/)
